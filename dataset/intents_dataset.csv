@@ -1,0 +1,226 @@
+text,label
+goodbye,exit
+please goodbye,exit
+can you goodbye,exit
+ok bye,exit
+please ok bye,exit
+can you ok bye,exit
+stop now,exit
+please stop now,exit
+can you stop now,exit
+shut down,exit
+please shut down,exit
+can you shut down,exit
+exit the assistant,exit
+please exit the assistant,exit
+can you exit the assistant,exit
+search python on wikipedia,wikipedia_search
+please search python on wikipedia,wikipedia_search
+can you search python on wikipedia,wikipedia_search
+look up Albert Einstein on wikipedia,wikipedia_search
+please look up Albert Einstein on wikipedia,wikipedia_search
+can you look up Albert Einstein on wikipedia,wikipedia_search
+tell me about AI from wikipedia,wikipedia_search
+please tell me about AI from wikipedia,wikipedia_search
+can you tell me about AI from wikipedia,wikipedia_search
+find Sachin Tendulkar on wikipedia,wikipedia_search
+please find Sachin Tendulkar on wikipedia,wikipedia_search
+can you find Sachin Tendulkar on wikipedia,wikipedia_search
+give me details of India from wikipedia,wikipedia_search
+please give me details of India from wikipedia,wikipedia_search
+can you give me details of India from wikipedia,wikipedia_search
+open youtube,open_youtube
+please open youtube,open_youtube
+can you open youtube,open_youtube
+launch youtube,open_youtube
+please launch youtube,open_youtube
+can you launch youtube,open_youtube
+start youtube,open_youtube
+please start youtube,open_youtube
+can you start youtube,open_youtube
+go to youtube,open_youtube
+please go to youtube,open_youtube
+can you go to youtube,open_youtube
+play videos on youtube,open_youtube
+please play videos on youtube,open_youtube
+can you play videos on youtube,open_youtube
+open google,open_google
+please open google,open_google
+can you open google,open_google
+launch google chrome,open_google
+please launch google chrome,open_google
+can you launch google chrome,open_google
+start google,open_google
+please start google,open_google
+can you start google,open_google
+go to google,open_google
+please go to google,open_google
+can you go to google,open_google
+search something on google,open_google
+please search something on google,open_google
+can you search something on google,open_google
+open gmail,open_gmail
+please open gmail,open_gmail
+can you open gmail,open_gmail
+check my email,open_gmail
+please check my email,open_gmail
+can you check my email,open_gmail
+launch gmail,open_gmail
+please launch gmail,open_gmail
+can you launch gmail,open_gmail
+show my inbox,open_gmail
+please show my inbox,open_gmail
+can you show my inbox,open_gmail
+compose an email,open_gmail
+please compose an email,open_gmail
+can you compose an email,open_gmail
+what is the weather in Delhi,get_weather
+please what is the weather in Delhi,get_weather
+can you what is the weather in Delhi,get_weather
+show me the weather forecast,get_weather
+please show me the weather forecast,get_weather
+can you show me the weather forecast,get_weather
+how is the weather today,get_weather
+please how is the weather today,get_weather
+can you how is the weather today,get_weather
+tell me the temperature,get_weather
+please tell me the temperature,get_weather
+can you tell me the temperature,get_weather
+will it rain today,get_weather
+please will it rain today,get_weather
+can you will it rain today,get_weather
+what is the time now,get_time
+please what is the time now,get_time
+can you what is the time now,get_time
+tell me the current time,get_time
+please tell me the current time,get_time
+can you tell me the current time,get_time
+show me the time,get_time
+please show me the time,get_time
+can you show me the time,get_time
+what's the clock,get_time
+please what's the clock,get_time
+can you what's the clock,get_time
+can you tell me the time,get_time
+please can you tell me the time,get_time
+can you can you tell me the time,get_time
+who are you,about_assistant
+please who are you,about_assistant
+can you who are you,about_assistant
+what can you do,about_assistant
+please what can you do,about_assistant
+can you what can you do,about_assistant
+introduce yourself,about_assistant
+please introduce yourself,about_assistant
+can you introduce yourself,about_assistant
+tell me about yourself,about_assistant
+please tell me about yourself,about_assistant
+can you tell me about yourself,about_assistant
+what is your purpose,about_assistant
+please what is your purpose,about_assistant
+can you what is your purpose,about_assistant
+who made you,creator
+please who made you,creator
+can you who made you,creator
+who created you,creator
+please who created you,creator
+can you who created you,creator
+who built you,creator
+please who built you,creator
+can you who built you,creator
+who is your developer,creator
+please who is your developer,creator
+can you who is your developer,creator
+who designed you,creator
+please who designed you,creator
+can you who designed you,creator
+open stackoverflow,open_stackoverflow
+please open stackoverflow,open_stackoverflow
+can you open stackoverflow,open_stackoverflow
+launch stackoverflow,open_stackoverflow
+please launch stackoverflow,open_stackoverflow
+can you launch stackoverflow,open_stackoverflow
+go to stackoverflow,open_stackoverflow
+please go to stackoverflow,open_stackoverflow
+can you go to stackoverflow,open_stackoverflow
+start stackoverflow,open_stackoverflow
+please start stackoverflow,open_stackoverflow
+can you start stackoverflow,open_stackoverflow
+stackoverflow website,open_stackoverflow
+please stackoverflow website,open_stackoverflow
+can you stackoverflow website,open_stackoverflow
+show me news,get_news
+please show me news,get_news
+can you show me news,get_news
+open headlines,get_news
+please open headlines,get_news
+can you open headlines,get_news
+latest news,get_news
+please latest news,get_news
+can you latest news,get_news
+what's in the news,get_news
+please what's in the news,get_news
+can you what's in the news,get_news
+times of india news,get_news
+please times of india news,get_news
+can you times of india news,get_news
+open camera,camera
+please open camera,camera
+can you open camera,camera
+take a photo,camera
+please take a photo,camera
+can you take a photo,camera
+capture picture,camera
+please capture picture,camera
+can you capture picture,camera
+snap a photo,camera
+please snap a photo,camera
+can you snap a photo,camera
+click photo,camera
+please click photo,camera
+can you click photo,camera
+search youtube for music,web_search
+please search youtube for music,web_search
+can you search youtube for music,web_search
+look up python tutorials,web_search
+please look up python tutorials,web_search
+can you look up python tutorials,web_search
+find cricket scores,web_search
+please find cricket scores,web_search
+can you find cricket scores,web_search
+search the web for news,web_search
+please search the web for news,web_search
+can you search the web for news,web_search
+google chatgpt,web_search
+please google chatgpt,web_search
+can you google chatgpt,web_search
+solve 2 plus 2,ask_question
+please solve 2 plus 2,ask_question
+can you solve 2 plus 2,ask_question
+what is the capital of France,ask_question
+please what is the capital of France,ask_question
+can you what is the capital of France,ask_question
+distance from Earth to Moon,ask_question
+please distance from Earth to Moon,ask_question
+can you distance from Earth to Moon,ask_question
+who is the president of USA,ask_question
+please who is the president of USA,ask_question
+can you who is the president of USA,ask_question
+calculate 50 factorial,ask_question
+please calculate 50 factorial,ask_question
+can you calculate 50 factorial,ask_question
+log off my pc,log_off
+please log off my pc,log_off
+can you log off my pc,log_off
+sign out computer,log_off
+please sign out computer,log_off
+can you sign out computer,log_off
+logout windows,log_off
+please logout windows,log_off
+can you logout windows,log_off
+log me out,log_off
+please log me out,log_off
+can you log me out,log_off
+sign off,log_off
+please sign off,log_off
+can you sign off,log_off

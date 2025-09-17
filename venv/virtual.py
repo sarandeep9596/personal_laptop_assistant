@@ -11,6 +11,9 @@ import wolframalpha
 import json
 import requests
 
+from intent import detect_intent
+import os
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'  # Hide TensorFlow info & warnings
 
 print('Loading your AI personal assistant - G One')
 
@@ -68,32 +71,28 @@ if __name__=='__main__':
             print('your personal assistant G-one is shutting down,Good bye')
             break
 
+        intent = detect_intent(statement)
 
-
-        if 'wikipedia' in statement:
-            speak('Searching Wikipedia...')
-            statement =statement.replace("wikipedia", "")
-            results = wikipedia.summary(statement, sentences=3)
+        if  intent == "wikipedia":
+            statement = statement.replace("wikipedia", "")
+            results = wikipedia.summary(statement, sentences=2)
             speak("According to Wikipedia")
-            print(results)
             speak(results)
 
-        elif 'open youtube' in statement:
+        elif intent == "open_youtube":
             webbrowser.open_new_tab("https://www.youtube.com")
-            speak("youtube is open now")
-            time.sleep(5)
+            speak("YouTube is open now")
 
-        elif 'open google' in statement:
+        elif intent == "open_google":
             webbrowser.open_new_tab("https://www.google.com")
-            speak("Google chrome is open now")
-            time.sleep(5)
+            speak("Google is open now")
 
-        elif 'open gmail' in statement:
+        elif intent=='open_gmail' :
             webbrowser.open_new_tab("gmail.com")
             speak("Google Mail open now")
             time.sleep(5)
 
-        elif "weather" in statement:
+        elif intent == "weather":
             api_key="8ef61edcf1c576d65d836254e11ea420"
             base_url="https://api.openweathermap.org/data/2.5/weather?"
             speak("whats the city name")
@@ -125,38 +124,38 @@ if __name__=='__main__':
 
 
 
-        elif 'time' in statement:
+        elif intent == "time":
             strTime=datetime.datetime.now().strftime("%H:%M:%S")
             speak(f"the time is {strTime}")
 
-        elif 'who are you' in statement or 'what can you do' in statement:
+        elif intent=="about_assistant":
             speak('I am G-one version 1 point O your persoanl assistant. I am programmed to minor tasks like'
                   'opening youtube,google chrome,gmail and stackoverflow ,predict time,take a photo,search wikipedia,predict weather' 
                   'in different cities , get top headline news from times of india and you can ask me computational or geographical questions too!')
 
 
-        elif "who made you" in statement or "who created you" in statement or "who discovered you" in statement:
+        elif intent=="creator":
             speak("I was built by Sarandeep")
             print("I was built by Sarandeep")
 
-        elif "open stackoverflow" in statement:
+        elif intent=="open_stackoverflow":
             webbrowser.open_new_tab("https://stackoverflow.com/login")
             speak("Here is stackoverflow")
 
-        elif 'news' in statement:
+        elif intent == "get_news":
             news = webbrowser.open_new_tab("https://timesofindia.indiatimes.com/home/headlines")
             speak('Here are some headlines from the Times of India,Happy reading')
             time.sleep(6)
 
-        elif "camera" in statement or "take a photo" in statement:
+        elif intent=="camera":
             ec.capture(0,"robo camera","img.jpg")
 
-        elif 'search'  in statement:
+        elif intent=="web_search":
             statement = statement.replace("search", "")
             webbrowser.open_new_tab(statement)
             time.sleep(5)
 
-        elif 'ask' in statement:
+        elif intent=="ask_question":
             speak('I can answer to computational and geographical questions and what question do you want to ask now')
             question=takeCommand()
             app_id="R2K75H-7ELALHR35X"
@@ -167,7 +166,7 @@ if __name__=='__main__':
             print(answer)
 
 
-        elif "log off" in statement or "sign out" in statement:
+        elif intent=="log_off":
             speak("Ok , your pc will log off in 10 sec make sure you exit from all applications")
             subprocess.call(["shutdown", "/l"])
 
